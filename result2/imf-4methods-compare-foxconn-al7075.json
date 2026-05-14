@@ -1,0 +1,106 @@
+{
+  "dg-fl": {
+    "5": {
+      "accuracy": 0.975,
+      "macro_f1": 0.9750063655475059,
+      "macro_recall": 0.9750000000000001,
+      "minority_recall": 0.95
+    },
+    "15": {
+      "accuracy": 0.9275,
+      "macro_f1": 0.92709272006675,
+      "macro_recall": 0.9275,
+      "minority_recall": 0.83
+    },
+    "25": {
+      "accuracy": 0.9125,
+      "macro_f1": 0.9118191603052808,
+      "macro_recall": 0.9125,
+      "minority_recall": 0.82
+    },
+    "50": {
+      "accuracy": 0.845,
+      "macro_f1": 0.8408314812778046,
+      "macro_recall": 0.845,
+      "minority_recall": 0.66
+    }
+  },
+  "fedavg": {
+    "5": {
+      "accuracy": 0.95,
+      "macro_f1": 0.9494299596420571,
+      "macro_recall": 0.95,
+      "minority_recall": 0.86
+    },
+    "15": {
+      "accuracy": 0.84,
+      "macro_f1": 0.8302548971624493,
+      "macro_recall": 0.8400000000000001,
+      "minority_recall": 0.53
+    },
+    "25": {
+      "accuracy": 0.77,
+      "macro_f1": 0.7348383305474893,
+      "macro_recall": 0.77,
+      "minority_recall": 0.25
+    },
+    "50": {
+      "accuracy": 0.7225,
+      "macro_f1": 0.6294580269337464,
+      "macro_recall": 0.7224999999999999,
+      "minority_recall": 0.01
+    }
+  },
+  "fedfocal": {
+    "5": {
+      "accuracy": 0.935,
+      "macro_f1": 0.9342875561451731,
+      "macro_recall": 0.935,
+      "minority_recall": 0.83
+    },
+    "15": {
+      "accuracy": 0.875,
+      "macro_f1": 0.8682487349063809,
+      "macro_recall": 0.875,
+      "minority_recall": 0.59
+    },
+    "25": {
+      "accuracy": 0.79,
+      "macro_f1": 0.765803159852576,
+      "macro_recall": 0.79,
+      "minority_recall": 0.33
+    },
+    "50": {
+      "accuracy": 0.7275,
+      "macro_f1": 0.644284574327188,
+      "macro_recall": 0.7275,
+      "minority_recall": 0.04
+    }
+  },
+  "fedprox": {
+    "5": {
+      "accuracy": 0.945,
+      "macro_f1": 0.9441602217433935,
+      "macro_recall": 0.945,
+      "minority_recall": 0.84
+    },
+    "15": {
+      "accuracy": 0.8375,
+      "macro_f1": 0.8277390640308671,
+      "macro_recall": 0.8374999999999999,
+      "minority_recall": 0.53
+    },
+    "25": {
+      "accuracy": 0.7675,
+      "macro_f1": 0.7309081694271912,
+      "macro_recall": 0.7675000000000001,
+      "minority_recall": 0.24
+    },
+    "50": {
+      "accuracy": 0.73,
+      "macro_f1": 0.6430779378048782,
+      "macro_recall": 0.7299999999999999,
+      "minority_recall": 0.03
+    }
+  }
+}

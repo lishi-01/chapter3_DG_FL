@@ -1,0 +1,660 @@
+{
+  "fixed_split_seed": 42,
+  "fixed_training_seed": 42,
+  "fixed_init_seed": 42,
+  "client_list": [
+    4
+  ],
+  "method_list": [
+    "fedavg",
+    "fedprox",
+    "fedfocal",
+    "dg-fl"
+  ],
+  "metrics": [
+    {
+      "seed": 42,
+      "init_seed": 42,
+      "training_seed": 42,
+      "experiment_config": {
+        "seed": 42,
+        "dataset": "foxconn",
+        "load": "al7075",
+        "cond": "8000rpm",
+        "num_classes": 4,
+        "num_clients": 4,
+        "num_rounds": 50,
+        "number": 100,
+        "num_epochs_local_training": 4,
+        "batch_size_local_training": 16,
+        "server_epoch": 10,
+        "match_epoch": 10,
+        "crt_epoch": 10,
+        "batch_real": 16,
+        "num_of_feature": 100,
+        "lr_feature": 0.1,
+        "lr_net": 0.01,
+        "batch_size_test": 100,
+        "lr_local_training": 0.01,
+        "device": "cuda:0",
+        "alpha": 50,
+        "beta": 50,
+        "dis_metric": "ours",
+        "data_path": "dataset_thesis\\foxconn_chapter2.npy",
+        "train_number": 100,
+        "valid_number": 50,
+        "test_number": 100,
+        "max_samples": 100,
+        "train_type": "fedavg",
+        "mu": 0.01,
+        "save_dir": "chapter3_DG_FL",
+        "client_fraction": 1.0,
+        "local_epoch_jitter": 0.0,
+        "label_noise_rate": 0.0,
+        "feature_noise_std": 0.0,
+        "adversarial_ratio": 0.0,
+        "adversarial_attack": "sign_flip",
+        "adversarial_scale": 5.0,
+        "disable_gradient_matching": false,
+        "disable_classifier_recalibration": false
+      },
+      "split_protocol": {
+        "split_seed": 42,
+        "train_valid_test_ratio": [
+          0.6,
+          0.2,
+          0.2
+        ],
+        "long_tail_imbalance_factor_alpha": 50.0,
+        "cross_client_quantity_skew_beta": 50.0,
+        "num_clients": 4,
+        "train_number_per_class_before_long_tail": 100,
+        "valid_number_per_class": 50,
+        "test_number_per_class": 100
+      },
+      "client_class_counts": [
+        [
+          73,
+          5,
+          0,
+          0
+        ],
+        [
+          20,
+          2,
+          0,
+          2
+        ],
+        [
+          5,
+          0,
+          5,
+          0
+        ],
+        [
+          2,
+          20,
+          2,
+          0
+        ]
+      ],
+      "train_type": "fedavg",
+      "dataset": "foxconn",
+      "load": "al7075",
+      "alpha": 50.0,
+      "beta": 50.0,
+      "num_of_feature": 100,
+      "minority_class": 3,
+      "mean_alignment": NaN,
+      "variance": NaN,
+      "validation_accuracy": 0.695,
+      "validation_macro_f1": 0.6132294429708224,
+      "validation_macro_recall": 0.695,
+      "minority_class_recall": 0.04,
+      "validation_minority_class_recall": 0.04,
+      "test_accuracy": 0.715,
+      "test_macro_f1": 0.6221240850329587,
+      "test_macro_recall": 0.715,
+      "test_minority_class_recall": 0.01,
+      "test_per_class_recall": [
+        1.0,
+        0.94,
+        0.91,
+        0.01
+      ],
+      "test_per_class_f1": [
+        0.790513833992095,
+        0.9353233830845772,
+        0.7428571428571429,
+        0.019801980198019802
+      ],
+      "test_confusion_matrix": [
+        [
+          100,
+          0,
+          0,
+          0
+        ],
+        [
+          6,
+          94,
+          0,
+          0
+        ],
+        [
+          2,
+          7,
+          91,
+          0
+        ],
+        [
+          45,
+          0,
+          54,
+          1
+        ]
+      ],
+      "best_round": 50,
+      "server_training_time_sec": 0.11974290036596358,
+      "server_aggregation_time_sec": 0.11974290036596358,
+      "server_optimization_time_sec": 0.0,
+      "local_training_time_sec": 5.010116101708263,
+      "communication_cost": {
+        "download_bytes": 167222400,
+        "upload_model_bytes": 167222400,
+        "upload_gradient_bytes": 0,
+        "total_bytes": 334444800
+      },
+      "client_fraction": 1.0,
+      "local_epoch_jitter": 0.0,
+      "label_noise_rate": 0.0,
+      "feature_noise_std": 0.0,
+      "adversarial_ratio": 0.0,
+      "adversarial_clients": [],
+      "num_clients": 4
+    },
+    {
+      "seed": 42,
+      "init_seed": 42,
+      "training_seed": 42,
+      "experiment_config": {
+        "seed": 42,
+        "dataset": "foxconn",
+        "load": "al7075",
+        "cond": "8000rpm",
+        "num_classes": 4,
+        "num_clients": 4,
+        "num_rounds": 50,
+        "number": 100,
+        "num_epochs_local_training": 4,
+        "batch_size_local_training": 16,
+        "server_epoch": 10,
+        "match_epoch": 10,
+        "crt_epoch": 10,
+        "batch_real": 16,
+        "num_of_feature": 100,
+        "lr_feature": 0.1,
+        "lr_net": 0.01,
+        "batch_size_test": 100,
+        "lr_local_training": 0.01,
+        "device": "cuda:0",
+        "alpha": 50,
+        "beta": 50,
+        "dis_metric": "ours",
+        "data_path": "dataset_thesis\\foxconn_chapter2.npy",
+        "train_number": 100,
+        "valid_number": 50,
+        "test_number": 100,
+        "max_samples": 100,
+        "train_type": "fedprox",
+        "mu": 0.01,
+        "save_dir": "chapter3_DG_FL",
+        "client_fraction": 1.0,
+        "local_epoch_jitter": 0.0,
+        "label_noise_rate": 0.0,
+        "feature_noise_std": 0.0,
+        "adversarial_ratio": 0.0,
+        "adversarial_attack": "sign_flip",
+        "adversarial_scale": 5.0,
+        "disable_gradient_matching": false,
+        "disable_classifier_recalibration": false
+      },
+      "split_protocol": {
+        "split_seed": 42,
+        "train_valid_test_ratio": [
+          0.6,
+          0.2,
+          0.2
+        ],
+        "long_tail_imbalance_factor_alpha": 50.0,
+        "cross_client_quantity_skew_beta": 50.0,
+        "num_clients": 4,
+        "train_number_per_class_before_long_tail": 100,
+        "valid_number_per_class": 50,
+        "test_number_per_class": 100
+      },
+      "client_class_counts": [
+        [
+          73,
+          5,
+          0,
+          0
+        ],
+        [
+          20,
+          2,
+          0,
+          2
+        ],
+        [
+          5,
+          0,
+          5,
+          0
+        ],
+        [
+          2,
+          20,
+          2,
+          0
+        ]
+      ],
+      "train_type": "fedprox",
+      "dataset": "foxconn",
+      "load": "al7075",
+      "alpha": 50.0,
+      "beta": 50.0,
+      "num_of_feature": 100,
+      "minority_class": 3,
+      "mean_alignment": NaN,
+      "variance": NaN,
+      "validation_accuracy": 0.7,
+      "validation_macro_f1": 0.6177990483109176,
+      "validation_macro_recall": 0.7,
+      "minority_class_recall": 0.04,
+      "validation_minority_class_recall": 0.04,
+      "test_accuracy": 0.7225,
+      "test_macro_f1": 0.6294688199535241,
+      "test_macro_recall": 0.7224999999999999,
+      "test_minority_class_recall": 0.01,
+      "test_per_class_recall": [
+        1.0,
+        0.94,
+        0.94,
+        0.01
+      ],
+      "test_per_class_f1": [
+        0.790513833992095,
+        0.9494949494949495,
+        0.7580645161290321,
+        0.019801980198019802
+      ],
+      "test_confusion_matrix": [
+        [
+          100,
+          0,
+          0,
+          0
+        ],
+        [
+          6,
+          94,
+          0,
+          0
+        ],
+        [
+          2,
+          4,
+          94,
+          0
+        ],
+        [
+          45,
+          0,
+          54,
+          1
+        ]
+      ],
+      "best_round": 50,
+      "server_training_time_sec": 0.09881110046990216,
+      "server_aggregation_time_sec": 0.09881110046990216,
+      "server_optimization_time_sec": 0.0,
+      "local_training_time_sec": 8.679034400032833,
+      "communication_cost": {
+        "download_bytes": 167222400,
+        "upload_model_bytes": 167222400,
+        "upload_gradient_bytes": 0,
+        "total_bytes": 334444800
+      },
+      "client_fraction": 1.0,
+      "local_epoch_jitter": 0.0,
+      "label_noise_rate": 0.0,
+      "feature_noise_std": 0.0,
+      "adversarial_ratio": 0.0,
+      "adversarial_clients": [],
+      "num_clients": 4
+    },
+    {
+      "seed": 42,
+      "init_seed": 42,
+      "training_seed": 42,
+      "experiment_config": {
+        "seed": 42,
+        "dataset": "foxconn",
+        "load": "al7075",
+        "cond": "8000rpm",
+        "num_classes": 4,
+        "num_clients": 4,
+        "num_rounds": 50,
+        "number": 100,
+        "num_epochs_local_training": 4,
+        "batch_size_local_training": 16,
+        "server_epoch": 10,
+        "match_epoch": 10,
+        "crt_epoch": 10,
+        "batch_real": 16,
+        "num_of_feature": 100,
+        "lr_feature": 0.1,
+        "lr_net": 0.01,
+        "batch_size_test": 100,
+        "lr_local_training": 0.01,
+        "device": "cuda:0",
+        "alpha": 50,
+        "beta": 50,
+        "dis_metric": "ours",
+        "data_path": "dataset_thesis\\foxconn_chapter2.npy",
+        "train_number": 100,
+        "valid_number": 50,
+        "test_number": 100,
+        "max_samples": 100,
+        "train_type": "fedfocal",
+        "mu": 0.01,
+        "save_dir": "chapter3_DG_FL",
+        "client_fraction": 1.0,
+        "local_epoch_jitter": 0.0,
+        "label_noise_rate": 0.0,
+        "feature_noise_std": 0.0,
+        "adversarial_ratio": 0.0,
+        "adversarial_attack": "sign_flip",
+        "adversarial_scale": 5.0,
+        "disable_gradient_matching": false,
+        "disable_classifier_recalibration": false
+      },
+      "split_protocol": {
+        "split_seed": 42,
+        "train_valid_test_ratio": [
+          0.6,
+          0.2,
+          0.2
+        ],
+        "long_tail_imbalance_factor_alpha": 50.0,
+        "cross_client_quantity_skew_beta": 50.0,
+        "num_clients": 4,
+        "train_number_per_class_before_long_tail": 100,
+        "valid_number_per_class": 50,
+        "test_number_per_class": 100
+      },
+      "client_class_counts": [
+        [
+          73,
+          5,
+          0,
+          0
+        ],
+        [
+          20,
+          2,
+          0,
+          2
+        ],
+        [
+          5,
+          0,
+          5,
+          0
+        ],
+        [
+          2,
+          20,
+          2,
+          0
+        ]
+      ],
+      "train_type": "fedfocal",
+      "dataset": "foxconn",
+      "load": "al7075",
+      "alpha": 50.0,
+      "beta": 50.0,
+      "num_of_feature": 100,
+      "minority_class": 3,
+      "mean_alignment": NaN,
+      "variance": NaN,
+      "validation_accuracy": 0.72,
+      "validation_macro_f1": 0.6439129979035638,
+      "validation_macro_recall": 0.72,
+      "minority_class_recall": 0.06,
+      "validation_minority_class_recall": 0.06,
+      "test_accuracy": 0.7275,
+      "test_macro_f1": 0.6446447441615065,
+      "test_macro_recall": 0.7275,
+      "test_minority_class_recall": 0.04,
+      "test_per_class_recall": [
+        1.0,
+        0.92,
+        0.95,
+        0.04
+      ],
+      "test_per_class_f1": [
+        0.8264462809917354,
+        0.9387755102040817,
+        0.7364341085271318,
+        0.07692307692307693
+      ],
+      "test_confusion_matrix": [
+        [
+          100,
+          0,
+          0,
+          0
+        ],
+        [
+          7,
+          92,
+          1,
+          0
+        ],
+        [
+          1,
+          4,
+          95,
+          0
+        ],
+        [
+          34,
+          0,
+          62,
+          4
+        ]
+      ],
+      "best_round": 50,
+      "server_training_time_sec": 0.11376180034130812,
+      "server_aggregation_time_sec": 0.11376180034130812,
+      "server_optimization_time_sec": 0.0,
+      "local_training_time_sec": 5.614893799414858,
+      "communication_cost": {
+        "download_bytes": 167222400,
+        "upload_model_bytes": 167222400,
+        "upload_gradient_bytes": 0,
+        "total_bytes": 334444800
+      },
+      "client_fraction": 1.0,
+      "local_epoch_jitter": 0.0,
+      "label_noise_rate": 0.0,
+      "feature_noise_std": 0.0,
+      "adversarial_ratio": 0.0,
+      "adversarial_clients": [],
+      "num_clients": 4
+    },
+    {
+      "seed": 42,
+      "init_seed": 42,
+      "training_seed": 42,
+      "experiment_config": {
+        "seed": 42,
+        "dataset": "foxconn",
+        "load": "al7075",
+        "cond": "8000rpm",
+        "num_classes": 4,
+        "num_clients": 4,
+        "num_rounds": 50,
+        "number": 100,
+        "num_epochs_local_training": 4,
+        "batch_size_local_training": 16,
+        "server_epoch": 10,
+        "match_epoch": 10,
+        "crt_epoch": 10,
+        "batch_real": 16,
+        "num_of_feature": 100,
+        "lr_feature": 0.1,
+        "lr_net": 0.01,
+        "batch_size_test": 100,
+        "lr_local_training": 0.01,
+        "device": "cuda:0",
+        "alpha": 50,
+        "beta": 50,
+        "dis_metric": "ours",
+        "data_path": "dataset_thesis\\foxconn_chapter2.npy",
+        "train_number": 100,
+        "valid_number": 50,
+        "test_number": 100,
+        "max_samples": 100,
+        "train_type": "dg-fl",
+        "mu": 0.01,
+        "save_dir": "chapter3_DG_FL",
+        "client_fraction": 1.0,
+        "local_epoch_jitter": 0.0,
+        "label_noise_rate": 0.0,
+        "feature_noise_std": 0.0,
+        "adversarial_ratio": 0.0,
+        "adversarial_attack": "sign_flip",
+        "adversarial_scale": 5.0,
+        "disable_gradient_matching": false,
+        "disable_classifier_recalibration": false
+      },
+      "split_protocol": {
+        "split_seed": 42,
+        "train_valid_test_ratio": [
+          0.6,
+          0.2,
+          0.2
+        ],
+        "long_tail_imbalance_factor_alpha": 50.0,
+        "cross_client_quantity_skew_beta": 50.0,
+        "num_clients": 4,
+        "train_number_per_class_before_long_tail": 100,
+        "valid_number_per_class": 50,
+        "test_number_per_class": 100
+      },
+      "client_class_counts": [
+        [
+          73,
+          5,
+          0,
+          0
+        ],
+        [
+          20,
+          2,
+          0,
+          2
+        ],
+        [
+          5,
+          0,
+          5,
+          0
+        ],
+        [
+          2,
+          20,
+          2,
+          0
+        ]
+      ],
+      "train_type": "dg-fl",
+      "dataset": "foxconn",
+      "load": "al7075",
+      "alpha": 50.0,
+      "beta": 50.0,
+      "num_of_feature": 100,
+      "minority_class": 3,
+      "mean_alignment": 0.5160071104764938,
+      "variance": 0.18026465558484817,
+      "validation_accuracy": 0.87,
+      "validation_macro_f1": 0.864942804397633,
+      "validation_macro_recall": 0.87,
+      "minority_class_recall": 0.62,
+      "validation_minority_class_recall": 0.62,
+      "test_accuracy": 0.835,
+      "test_macro_f1": 0.8251886178657435,
+      "test_macro_recall": 0.835,
+      "test_minority_class_recall": 0.52,
+      "test_per_class_recall": [
+        0.97,
+        0.93,
+        0.92,
+        0.52
+      ],
+      "test_per_class_f1": [
+        0.8362068965517241,
+        0.9253731343283582,
+        0.863849765258216,
+        0.6753246753246753
+      ],
+      "test_confusion_matrix": [
+        [
+          97,
+          3,
+          0,
+          0
+        ],
+        [
+          3,
+          93,
+          4,
+          0
+        ],
+        [
+          1,
+          5,
+          92,
+          2
+        ],
+        [
+          31,
+          0,
+          17,
+          52
+        ]
+      ],
+      "best_round": 49,
+      "server_training_time_sec": 96.1831288007088,
+      "server_aggregation_time_sec": 0.11887400038540363,
+      "server_optimization_time_sec": 96.0642548003234,
+      "local_training_time_sec": 12.974607200594619,
+      "communication_cost": {
+        "download_bytes": 167222400,
+        "upload_model_bytes": 167222400,
+        "upload_gradient_bytes": 1651200,
+        "total_bytes": 336096000
+      },
+      "client_fraction": 1.0,
+      "local_epoch_jitter": 0.0,
+      "label_noise_rate": 0.0,
+      "feature_noise_std": 0.0,
+      "adversarial_ratio": 0.0,
+      "adversarial_clients": [],
+      "num_clients": 4
+    }
+  ]
+}

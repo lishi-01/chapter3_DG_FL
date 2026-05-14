@@ -1,0 +1,829 @@
+{
+  "fixed_split_seed": 42,
+  "fixed_training_seed": 42,
+  "fixed_init_seed": 42,
+  "loss_alpha_list": [
+    0.1,
+    0.3,
+    0.5,
+    0.7,
+    0.9
+  ],
+  "metrics": [
+    {
+      "seed": 42,
+      "init_seed": 42,
+      "training_seed": 42,
+      "experiment_config": {
+        "seed": 42,
+        "dataset": "foxconn",
+        "load": "al7075",
+        "cond": "8000rpm",
+        "num_classes": 4,
+        "num_clients": 4,
+        "num_rounds": 50,
+        "number": 100,
+        "num_epochs_local_training": 4,
+        "batch_size_local_training": 16,
+        "server_epoch": 10,
+        "match_epoch": 10,
+        "crt_epoch": 10,
+        "batch_real": 16,
+        "num_of_feature": 100,
+        "lr_feature": 0.1,
+        "lr_net": 0.01,
+        "loss_alpha": 0.1,
+        "batch_size_test": 100,
+        "lr_local_training": 0.01,
+        "device": "cuda:0",
+        "alpha": 50,
+        "beta": 50,
+        "dis_metric": "ours",
+        "data_path": "dataset_thesis\\foxconn_chapter2.npy",
+        "train_number": 100,
+        "valid_number": 50,
+        "test_number": 100,
+        "max_samples": 100,
+        "train_type": "dg-fl",
+        "mu": 0.01,
+        "save_dir": "chapter3_DG_FL",
+        "client_fraction": 1.0,
+        "local_epoch_jitter": 0.0,
+        "label_noise_rate": 0.0,
+        "feature_noise_std": 0.0,
+        "adversarial_ratio": 0.0,
+        "adversarial_attack": "sign_flip",
+        "adversarial_scale": 5.0,
+        "disable_gradient_matching": false,
+        "disable_classifier_recalibration": false
+      },
+      "split_protocol": {
+        "split_seed": 7,
+        "train_valid_test_ratio": [
+          0.6,
+          0.2,
+          0.2
+        ],
+        "long_tail_imbalance_factor_alpha": 50.0,
+        "cross_client_quantity_skew_beta": 50.0,
+        "num_clients": 4,
+        "train_number_per_class_before_long_tail": 100,
+        "valid_number_per_class": 50,
+        "test_number_per_class": 100
+      },
+      "client_class_counts": [
+        [
+          73,
+          5,
+          0,
+          0
+        ],
+        [
+          20,
+          2,
+          0,
+          2
+        ],
+        [
+          5,
+          0,
+          5,
+          0
+        ],
+        [
+          2,
+          20,
+          2,
+          0
+        ]
+      ],
+      "train_type": "dg-fl",
+      "dataset": "foxconn",
+      "load": "al7075",
+      "alpha": 50.0,
+      "beta": 50.0,
+      "loss_alpha": 0.1,
+      "num_of_feature": 100,
+      "minority_class": 3,
+      "mean_alignment": 0.5143859591335058,
+      "variance": 0.18155495811352218,
+      "validation_accuracy": 0.86,
+      "validation_macro_f1": 0.8553772846881446,
+      "validation_macro_recall": 0.86,
+      "minority_class_recall": 0.66,
+      "validation_minority_class_recall": 0.66,
+      "test_accuracy": 0.8475,
+      "test_macro_f1": 0.8386788183021512,
+      "test_macro_recall": 0.8475,
+      "test_minority_class_recall": 0.56,
+      "test_per_class_recall": [
+        0.97,
+        0.97,
+        0.89,
+        0.56
+      ],
+      "test_per_class_f1": [
+        0.8858447488584476,
+        0.9326923076923077,
+        0.8317757009345794,
+        0.7044025157232704
+      ],
+      "test_confusion_matrix": [
+        [
+          97,
+          3,
+          0,
+          0
+        ],
+        [
+          2,
+          97,
+          1,
+          0
+        ],
+        [
+          0,
+          8,
+          89,
+          3
+        ],
+        [
+          20,
+          0,
+          24,
+          56
+        ]
+      ],
+      "best_round": 40,
+      "server_training_time_sec": 98.71155460062437,
+      "server_aggregation_time_sec": 0.10389669984579086,
+      "server_optimization_time_sec": 98.60765790077858,
+      "local_training_time_sec": 13.054594399873167,
+      "communication_cost": {
+        "download_bytes": 167222400,
+        "upload_model_bytes": 167222400,
+        "upload_gradient_bytes": 1651200,
+        "total_bytes": 336096000
+      },
+      "client_fraction": 1.0,
+      "local_epoch_jitter": 0.0,
+      "label_noise_rate": 0.0,
+      "feature_noise_std": 0.0,
+      "adversarial_ratio": 0.0,
+      "adversarial_clients": [],
+      "ablation": "loss-alpha-0.1"
+    },
+    {
+      "seed": 42,
+      "init_seed": 42,
+      "training_seed": 42,
+      "experiment_config": {
+        "seed": 42,
+        "dataset": "foxconn",
+        "load": "al7075",
+        "cond": "8000rpm",
+        "num_classes": 4,
+        "num_clients": 4,
+        "num_rounds": 50,
+        "number": 100,
+        "num_epochs_local_training": 4,
+        "batch_size_local_training": 16,
+        "server_epoch": 10,
+        "match_epoch": 10,
+        "crt_epoch": 10,
+        "batch_real": 16,
+        "num_of_feature": 100,
+        "lr_feature": 0.1,
+        "lr_net": 0.01,
+        "loss_alpha": 0.3,
+        "batch_size_test": 100,
+        "lr_local_training": 0.01,
+        "device": "cuda:0",
+        "alpha": 50,
+        "beta": 50,
+        "dis_metric": "ours",
+        "data_path": "dataset_thesis\\foxconn_chapter2.npy",
+        "train_number": 100,
+        "valid_number": 50,
+        "test_number": 100,
+        "max_samples": 100,
+        "train_type": "dg-fl",
+        "mu": 0.01,
+        "save_dir": "chapter3_DG_FL",
+        "client_fraction": 1.0,
+        "local_epoch_jitter": 0.0,
+        "label_noise_rate": 0.0,
+        "feature_noise_std": 0.0,
+        "adversarial_ratio": 0.0,
+        "adversarial_attack": "sign_flip",
+        "adversarial_scale": 5.0,
+        "disable_gradient_matching": false,
+        "disable_classifier_recalibration": false
+      },
+      "split_protocol": {
+        "split_seed": 7,
+        "train_valid_test_ratio": [
+          0.6,
+          0.2,
+          0.2
+        ],
+        "long_tail_imbalance_factor_alpha": 50.0,
+        "cross_client_quantity_skew_beta": 50.0,
+        "num_clients": 4,
+        "train_number_per_class_before_long_tail": 100,
+        "valid_number_per_class": 50,
+        "test_number_per_class": 100
+      },
+      "client_class_counts": [
+        [
+          73,
+          5,
+          0,
+          0
+        ],
+        [
+          20,
+          2,
+          0,
+          2
+        ],
+        [
+          5,
+          0,
+          5,
+          0
+        ],
+        [
+          2,
+          20,
+          2,
+          0
+        ]
+      ],
+      "train_type": "dg-fl",
+      "dataset": "foxconn",
+      "load": "al7075",
+      "alpha": 50.0,
+      "beta": 50.0,
+      "loss_alpha": 0.3,
+      "num_of_feature": 100,
+      "minority_class": 3,
+      "mean_alignment": 0.5227915700525045,
+      "variance": 0.18689124469872126,
+      "validation_accuracy": 0.885,
+      "validation_macro_f1": 0.8830880786438202,
+      "validation_macro_recall": 0.885,
+      "minority_class_recall": 0.72,
+      "validation_minority_class_recall": 0.72,
+      "test_accuracy": 0.86,
+      "test_macro_f1": 0.8543818820374552,
+      "test_macro_recall": 0.86,
+      "test_minority_class_recall": 0.62,
+      "test_per_class_recall": [
+        0.98,
+        0.95,
+        0.89,
+        0.62
+      ],
+      "test_per_class_f1": [
+        0.9074074074074074,
+        0.9268292682926829,
+        0.8317757009345794,
+        0.7515151515151515
+      ],
+      "test_confusion_matrix": [
+        [
+          98,
+          2,
+          0,
+          0
+        ],
+        [
+          3,
+          95,
+          2,
+          0
+        ],
+        [
+          0,
+          8,
+          89,
+          3
+        ],
+        [
+          15,
+          0,
+          23,
+          62
+        ]
+      ],
+      "best_round": 30,
+      "server_training_time_sec": 121.72954549780115,
+      "server_aggregation_time_sec": 0.14936779905110598,
+      "server_optimization_time_sec": 121.58017769875005,
+      "local_training_time_sec": 16.45517220022157,
+      "communication_cost": {
+        "download_bytes": 167222400,
+        "upload_model_bytes": 167222400,
+        "upload_gradient_bytes": 1651200,
+        "total_bytes": 336096000
+      },
+      "client_fraction": 1.0,
+      "local_epoch_jitter": 0.0,
+      "label_noise_rate": 0.0,
+      "feature_noise_std": 0.0,
+      "adversarial_ratio": 0.0,
+      "adversarial_clients": [],
+      "ablation": "loss-alpha-0.3"
+    },
+    {
+      "seed": 42,
+      "init_seed": 42,
+      "training_seed": 42,
+      "experiment_config": {
+        "seed": 42,
+        "dataset": "foxconn",
+        "load": "al7075",
+        "cond": "8000rpm",
+        "num_classes": 4,
+        "num_clients": 4,
+        "num_rounds": 50,
+        "number": 100,
+        "num_epochs_local_training": 4,
+        "batch_size_local_training": 16,
+        "server_epoch": 10,
+        "match_epoch": 10,
+        "crt_epoch": 10,
+        "batch_real": 16,
+        "num_of_feature": 100,
+        "lr_feature": 0.1,
+        "lr_net": 0.01,
+        "loss_alpha": 0.5,
+        "batch_size_test": 100,
+        "lr_local_training": 0.01,
+        "device": "cuda:0",
+        "alpha": 50,
+        "beta": 50,
+        "dis_metric": "ours",
+        "data_path": "dataset_thesis\\foxconn_chapter2.npy",
+        "train_number": 100,
+        "valid_number": 50,
+        "test_number": 100,
+        "max_samples": 100,
+        "train_type": "dg-fl",
+        "mu": 0.01,
+        "save_dir": "chapter3_DG_FL",
+        "client_fraction": 1.0,
+        "local_epoch_jitter": 0.0,
+        "label_noise_rate": 0.0,
+        "feature_noise_std": 0.0,
+        "adversarial_ratio": 0.0,
+        "adversarial_attack": "sign_flip",
+        "adversarial_scale": 5.0,
+        "disable_gradient_matching": false,
+        "disable_classifier_recalibration": false
+      },
+      "split_protocol": {
+        "split_seed": 7,
+        "train_valid_test_ratio": [
+          0.6,
+          0.2,
+          0.2
+        ],
+        "long_tail_imbalance_factor_alpha": 50.0,
+        "cross_client_quantity_skew_beta": 50.0,
+        "num_clients": 4,
+        "train_number_per_class_before_long_tail": 100,
+        "valid_number_per_class": 50,
+        "test_number_per_class": 100
+      },
+      "client_class_counts": [
+        [
+          73,
+          5,
+          0,
+          0
+        ],
+        [
+          20,
+          2,
+          0,
+          2
+        ],
+        [
+          5,
+          0,
+          5,
+          0
+        ],
+        [
+          2,
+          20,
+          2,
+          0
+        ]
+      ],
+      "train_type": "dg-fl",
+      "dataset": "foxconn",
+      "load": "al7075",
+      "alpha": 50.0,
+      "beta": 50.0,
+      "loss_alpha": 0.5,
+      "num_of_feature": 100,
+      "minority_class": 3,
+      "mean_alignment": 0.5156664755195379,
+      "variance": 0.1844176811389453,
+      "validation_accuracy": 0.885,
+      "validation_macro_f1": 0.8837373737373737,
+      "validation_macro_recall": 0.885,
+      "minority_class_recall": 0.74,
+      "validation_minority_class_recall": 0.74,
+      "test_accuracy": 0.8575,
+      "test_macro_f1": 0.8531286995976485,
+      "test_macro_recall": 0.8575,
+      "test_minority_class_recall": 0.65,
+      "test_per_class_recall": [
+        0.98,
+        0.93,
+        0.87,
+        0.65
+      ],
+      "test_per_class_f1": [
+        0.890909090909091,
+        0.9207920792079208,
+        0.8405797101449274,
+        0.7602339181286549
+      ],
+      "test_confusion_matrix": [
+        [
+          98,
+          2,
+          0,
+          0
+        ],
+        [
+          4,
+          93,
+          3,
+          0
+        ],
+        [
+          0,
+          7,
+          87,
+          6
+        ],
+        [
+          18,
+          0,
+          17,
+          65
+        ]
+      ],
+      "best_round": 28,
+      "server_training_time_sec": 138.87476389971562,
+      "server_aggregation_time_sec": 0.1780349004548043,
+      "server_optimization_time_sec": 138.6967289992608,
+      "local_training_time_sec": 18.89675619942136,
+      "communication_cost": {
+        "download_bytes": 167222400,
+        "upload_model_bytes": 167222400,
+        "upload_gradient_bytes": 1651200,
+        "total_bytes": 336096000
+      },
+      "client_fraction": 1.0,
+      "local_epoch_jitter": 0.0,
+      "label_noise_rate": 0.0,
+      "feature_noise_std": 0.0,
+      "adversarial_ratio": 0.0,
+      "adversarial_clients": [],
+      "ablation": "loss-alpha-0.5"
+    },
+    {
+      "seed": 42,
+      "init_seed": 42,
+      "training_seed": 42,
+      "experiment_config": {
+        "seed": 42,
+        "dataset": "foxconn",
+        "load": "al7075",
+        "cond": "8000rpm",
+        "num_classes": 4,
+        "num_clients": 4,
+        "num_rounds": 50,
+        "number": 100,
+        "num_epochs_local_training": 4,
+        "batch_size_local_training": 16,
+        "server_epoch": 10,
+        "match_epoch": 10,
+        "crt_epoch": 10,
+        "batch_real": 16,
+        "num_of_feature": 100,
+        "lr_feature": 0.1,
+        "lr_net": 0.01,
+        "loss_alpha": 0.7,
+        "batch_size_test": 100,
+        "lr_local_training": 0.01,
+        "device": "cuda:0",
+        "alpha": 50,
+        "beta": 50,
+        "dis_metric": "ours",
+        "data_path": "dataset_thesis\\foxconn_chapter2.npy",
+        "train_number": 100,
+        "valid_number": 50,
+        "test_number": 100,
+        "max_samples": 100,
+        "train_type": "dg-fl",
+        "mu": 0.01,
+        "save_dir": "chapter3_DG_FL",
+        "client_fraction": 1.0,
+        "local_epoch_jitter": 0.0,
+        "label_noise_rate": 0.0,
+        "feature_noise_std": 0.0,
+        "adversarial_ratio": 0.0,
+        "adversarial_attack": "sign_flip",
+        "adversarial_scale": 5.0,
+        "disable_gradient_matching": false,
+        "disable_classifier_recalibration": false
+      },
+      "split_protocol": {
+        "split_seed": 7,
+        "train_valid_test_ratio": [
+          0.6,
+          0.2,
+          0.2
+        ],
+        "long_tail_imbalance_factor_alpha": 50.0,
+        "cross_client_quantity_skew_beta": 50.0,
+        "num_clients": 4,
+        "train_number_per_class_before_long_tail": 100,
+        "valid_number_per_class": 50,
+        "test_number_per_class": 100
+      },
+      "client_class_counts": [
+        [
+          73,
+          5,
+          0,
+          0
+        ],
+        [
+          20,
+          2,
+          0,
+          2
+        ],
+        [
+          5,
+          0,
+          5,
+          0
+        ],
+        [
+          2,
+          20,
+          2,
+          0
+        ]
+      ],
+      "train_type": "dg-fl",
+      "dataset": "foxconn",
+      "load": "al7075",
+      "alpha": 50.0,
+      "beta": 50.0,
+      "loss_alpha": 0.7,
+      "num_of_feature": 100,
+      "minority_class": 3,
+      "mean_alignment": 0.5021175667643547,
+      "variance": 0.1857799954598333,
+      "validation_accuracy": 0.88,
+      "validation_macro_f1": 0.8777036149560902,
+      "validation_macro_recall": 0.8799999999999999,
+      "minority_class_recall": 0.7,
+      "validation_minority_class_recall": 0.7,
+      "test_accuracy": 0.845,
+      "test_macro_f1": 0.8410478395850253,
+      "test_macro_recall": 0.845,
+      "test_minority_class_recall": 0.67,
+      "test_per_class_recall": [
+        0.97,
+        0.93,
+        0.81,
+        0.67
+      ],
+      "test_per_class_f1": [
+        0.8858447488584476,
+        0.9029126213592233,
+        0.8140703517587939,
+        0.7613636363636364
+      ],
+      "test_confusion_matrix": [
+        [
+          97,
+          3,
+          0,
+          0
+        ],
+        [
+          3,
+          93,
+          4,
+          0
+        ],
+        [
+          0,
+          10,
+          81,
+          9
+        ],
+        [
+          19,
+          0,
+          14,
+          67
+        ]
+      ],
+      "best_round": 36,
+      "server_training_time_sec": 138.42783850082196,
+      "server_aggregation_time_sec": 0.19991200137883425,
+      "server_optimization_time_sec": 138.22792649944313,
+      "local_training_time_sec": 18.61354999942705,
+      "communication_cost": {
+        "download_bytes": 167222400,
+        "upload_model_bytes": 167222400,
+        "upload_gradient_bytes": 1651200,
+        "total_bytes": 336096000
+      },
+      "client_fraction": 1.0,
+      "local_epoch_jitter": 0.0,
+      "label_noise_rate": 0.0,
+      "feature_noise_std": 0.0,
+      "adversarial_ratio": 0.0,
+      "adversarial_clients": [],
+      "ablation": "loss-alpha-0.7"
+    },
+    {
+      "seed": 42,
+      "init_seed": 42,
+      "training_seed": 42,
+      "experiment_config": {
+        "seed": 42,
+        "dataset": "foxconn",
+        "load": "al7075",
+        "cond": "8000rpm",
+        "num_classes": 4,
+        "num_clients": 4,
+        "num_rounds": 50,
+        "number": 100,
+        "num_epochs_local_training": 4,
+        "batch_size_local_training": 16,
+        "server_epoch": 10,
+        "match_epoch": 10,
+        "crt_epoch": 10,
+        "batch_real": 16,
+        "num_of_feature": 100,
+        "lr_feature": 0.1,
+        "lr_net": 0.01,
+        "loss_alpha": 0.9,
+        "batch_size_test": 100,
+        "lr_local_training": 0.01,
+        "device": "cuda:0",
+        "alpha": 50,
+        "beta": 50,
+        "dis_metric": "ours",
+        "data_path": "dataset_thesis\\foxconn_chapter2.npy",
+        "train_number": 100,
+        "valid_number": 50,
+        "test_number": 100,
+        "max_samples": 100,
+        "train_type": "dg-fl",
+        "mu": 0.01,
+        "save_dir": "chapter3_DG_FL",
+        "client_fraction": 1.0,
+        "local_epoch_jitter": 0.0,
+        "label_noise_rate": 0.0,
+        "feature_noise_std": 0.0,
+        "adversarial_ratio": 0.0,
+        "adversarial_attack": "sign_flip",
+        "adversarial_scale": 5.0,
+        "disable_gradient_matching": false,
+        "disable_classifier_recalibration": false
+      },
+      "split_protocol": {
+        "split_seed": 7,
+        "train_valid_test_ratio": [
+          0.6,
+          0.2,
+          0.2
+        ],
+        "long_tail_imbalance_factor_alpha": 50.0,
+        "cross_client_quantity_skew_beta": 50.0,
+        "num_clients": 4,
+        "train_number_per_class_before_long_tail": 100,
+        "valid_number_per_class": 50,
+        "test_number_per_class": 100
+      },
+      "client_class_counts": [
+        [
+          73,
+          5,
+          0,
+          0
+        ],
+        [
+          20,
+          2,
+          0,
+          2
+        ],
+        [
+          5,
+          0,
+          5,
+          0
+        ],
+        [
+          2,
+          20,
+          2,
+          0
+        ]
+      ],
+      "train_type": "dg-fl",
+      "dataset": "foxconn",
+      "load": "al7075",
+      "alpha": 50.0,
+      "beta": 50.0,
+      "loss_alpha": 0.9,
+      "num_of_feature": 100,
+      "minority_class": 3,
+      "mean_alignment": 0.5274823792278767,
+      "variance": 0.18489509419014113,
+      "validation_accuracy": 0.865,
+      "validation_macro_f1": 0.8613695478191277,
+      "validation_macro_recall": 0.865,
+      "minority_class_recall": 0.66,
+      "validation_minority_class_recall": 0.66,
+      "test_accuracy": 0.8375,
+      "test_macro_f1": 0.8337054996435476,
+      "test_macro_recall": 0.8375,
+      "test_minority_class_recall": 0.65,
+      "test_per_class_recall": [
+        0.96,
+        0.93,
+        0.81,
+        0.65
+      ],
+      "test_per_class_f1": [
+        0.8533333333333333,
+        0.916256157635468,
+        0.8307692307692308,
+        0.7344632768361582
+      ],
+      "test_confusion_matrix": [
+        [
+          96,
+          4,
+          0,
+          0
+        ],
+        [
+          3,
+          93,
+          4,
+          0
+        ],
+        [
+          1,
+          6,
+          81,
+          12
+        ],
+        [
+          25,
+          0,
+          10,
+          65
+        ]
+      ],
+      "best_round": 16,
+      "server_training_time_sec": 156.82302540005185,
+      "server_aggregation_time_sec": 0.20410979934968054,
+      "server_optimization_time_sec": 156.61891560070217,
+      "local_training_time_sec": 20.963097799103707,
+      "communication_cost": {
+        "download_bytes": 167222400,
+        "upload_model_bytes": 167222400,
+        "upload_gradient_bytes": 1651200,
+        "total_bytes": 336096000
+      },
+      "client_fraction": 1.0,
+      "local_epoch_jitter": 0.0,
+      "label_noise_rate": 0.0,
+      "feature_noise_std": 0.0,
+      "adversarial_ratio": 0.0,
+      "adversarial_clients": [],
+      "ablation": "loss-alpha-0.9"
+    }
+  ]
+}
